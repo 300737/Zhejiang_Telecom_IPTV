@@ -29,6 +29,8 @@ rtsp://115.233.41.137/PLTV/88888913/224/3221229154/52628615.smil
 rtsp://115.233.41.137/PLTV/88888913/224/3221228088/10000100000000060000000002633381_0.smil
 #EXTINF:-1 tvg-id="CCTV16奥林匹克" tvg-name="CCTV16奥林匹克" tvg-logo="https://{{your_logo_address}}/Logo/CCTV16.png" group-title="央视高清",CCTV16奥林匹克高清
 rtsp://115.233.41.137/PLTV/88888913/224/3221229307/70526246.smil
+#EXTINF:-1 tvg-id="环球奇观" tvg-name="环球奇观" tvg-logo="https://{{your_logo_address}}/Logo/环球奇观.png" group-title="央视高清",环球奇观
+rtsp://115.233.41.137/PLTV/88888913/224/3221229483/152252603.smil
 #EXTINF:-1 tvg-id="CCTV1综合" tvg-name="CCTV1综合" tvg-logo="https://{{your_logo_address}}/Logo/CCTV1.png" group-title="央视标清",CCTV1综合
 rtsp://115.233.41.137/PLTV/88888913/224/3221227767/10000100000000060000000000304156_0.smil
 #EXTINF:-1 tvg-id="CCTV2财经" tvg-name="CCTV2财经" tvg-logo="https://{{your_logo_address}}/Logo/CCTV2.png" group-title="央视标清",CCTV2财经
@@ -57,6 +59,8 @@ rtsp://115.233.41.137/PLTV/88888913/224/3221227747/10000100000000060000000000304
 rtsp://115.233.41.137/PLTV/88888913/224/3221227993/10000100000000060000000000794054_0.smil
 #EXTINF:-1 tvg-id="CCTV17农业农村" tvg-name="CCTV17农业农村" tvg-logo="https://{{your_logo_address}}/Logo/CCTV17.png" group-title="央视标清",CCTV17农业农村
 rtsp://115.233.41.137/PLTV/88888913/224/3221229176/54864243.smil
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://{{your_logo_address}}/Logo/CCTV-4K.png" group-title="4K超高清",CCTV-4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229486/156724272.smil
 #EXTINF:-1 tvg-id="CCTV16奥林匹克" tvg-name="CCTV16奥林匹克" tvg-logo="https://{{your_logo_address}}/Logo/CCTV16.png" group-title="4K超高清",CCTV16奥林匹克4K
 rtsp://115.233.41.137/PLTV/88888913/224/3221229331/74036079.smil
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://{{your_logo_address}}/Logo/北京卫视4K.png" group-title="4K超高清",北京卫视4K
@@ -237,8 +241,6 @@ rtsp://115.233.41.137/PLTV/88888913/224/3221229156/52579500.smil
 rtsp://115.233.41.137/PLTV/88888913/224/3221229142/52579609.smil
 #EXTINF:-1 tvg-id="杭州5青少高清" tvg-name="杭州5青少高清" tvg-logo="https://{{your_logo_address}}/Logo/杭州青少.png" group-title="地方高清",杭州5青少高清
 rtsp://115.233.41.137/PLTV/88888913/224/3221229217/57567111.smil
-#EXTINF:-1 tvg-id="杭州导视高清" tvg-name="杭州导视高清" tvg-logo="https://{{your_logo_address}}/Logo/杭州导视.png" group-title="地方高清",杭州导视高清
-rtsp://115.233.41.137/PLTV/88888913/224/3221229263/52579543.smil
 #EXTINF:-1 tvg-id="绍兴新闻综合" tvg-name="绍兴新闻综合" tvg-logo="https://{{your_logo_address}}/Logo/绍兴新闻综合.png" group-title="地方高清",绍兴新闻综合
 rtsp://115.233.41.137/PLTV/88888913/224/3221228982/10000100000000060000000004011299_0.smil
 #EXTINF:-1 tvg-id="宁波1新闻" tvg-name="宁波1新闻" tvg-logo="https://{{your_logo_address}}/Logo/宁波新闻综合.png" group-title="地方高清",宁波1新闻
@@ -249,6 +251,12 @@ rtsp://115.233.41.137/PLTV/88888913/224/3221229146/52584043.smil
 rtsp://115.233.41.137/PLTV/88888913/224/3221229205/52584046.smil
 #EXTINF:-1 tvg-id="宁波4影视" tvg-name="宁波4影视" tvg-logo="https://{{your_logo_address}}/Logo/宁波影视剧.png" group-title="地方高清",宁波4影视
 rtsp://115.233.41.137/PLTV/88888913/224/3221229209/52584148.smil
+#EXTINF:-1 tvg-id="温州新闻综合" tvg-name="温州新闻综合" tvg-logo="https://{{your_logo_address}}/Logo/温州新闻综合.png" group-title="地方高清",温州新闻综合
+rtsp://115.233.41.137/PLTV/88888913/224/3221228993/10000100000000060000000004199197_0.smil
+#EXTINF:-1 tvg-id="温州经济科技" tvg-name="温州经济科技" tvg-logo="https://{{your_logo_address}}/Logo/温州经济科技.png" group-title="地方高清",温州经济科技
+rtsp://115.233.41.137/PLTV/88888913/224/3221229476/147415727.smil
+#EXTINF:-1 tvg-id="温州都市生活" tvg-name="温州都市生活" tvg-logo="https://{{your_logo_address}}/Logo/温州都市生活.png" group-title="地方高清",温州都市生活
+rtsp://115.233.41.137/PLTV/88888913/224/3221229479/147415924.smil
 #EXTINF:-1 tvg-id="钱江频道" tvg-name="钱江频道" tvg-logo="https://{{your_logo_address}}/Logo/钱江频道.png" group-title="地方标清",钱江频道
 rtsp://115.233.41.137/PLTV/88888913/224/3221227790/10000100000000060000000000304158_0.smil
 #EXTINF:-1 tvg-id="浙江经济生活" tvg-name="浙江经济生活" tvg-logo="https://{{your_logo_address}}/Logo/浙江经济生活.png" group-title="地方标清",浙江经济生活
@@ -271,26 +279,10 @@ rtsp://115.233.41.137/PLTV/88888913/224/3221228035/10000100000000060000000000979
 rtsp://115.233.41.137/PLTV/88888913/224/3221228023/10000100000000060000000000979322_0.smil
 #EXTINF:-1 tvg-id="杭州5青少" tvg-name="杭州5青少" tvg-logo="https://{{your_logo_address}}/Logo/杭州青少.png" group-title="地方标清",杭州5青少
 rtsp://115.233.41.137/PLTV/88888913/224/3221228018/10000100000000060000000000979313_0.smil
-#EXTINF:-1 tvg-id="杭州导视" tvg-name="杭州导视" tvg-logo="https://{{your_logo_address}}/Logo/杭州导视.png" group-title="地方标清",杭州导视
-rtsp://115.233.41.137/PLTV/88888913/224/3221229124/10000100000000060000000005446941_0.smil
 #EXTINF:-1 tvg-id="金华新闻综合" tvg-name="金华新闻综合" tvg-logo="https://{{your_logo_address}}/Logo/金华新闻综合.png" group-title="地方标清",金华新闻综合
 rtsp://115.233.41.137/PLTV/88888913/224/3221228987/10000100000000060000000004035009_0.smil
-#EXTINF:-1 tvg-id="多彩文体" tvg-name="多彩文体" tvg-logo="https://{{your_logo_address}}/Logo/欢笑剧场.png" group-title="付费高清",多彩文体
-rtsp://115.233.41.137/PLTV/88888913/224/3221229240/72486906.smil
-#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://{{your_logo_address}}/Logo/都市剧场.png" group-title="付费高清",都市剧场
-rtsp://115.233.41.137/PLTV/88888913/224/3221229244/72486950.smil
-#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="https://{{your_logo_address}}/Logo/法治天地.png" group-title="付费高清",法治天地
-rtsp://115.233.41.137/PLTV/88888913/224/3221229323/72486984.smil
-#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://{{your_logo_address}}/Logo/动漫秀场.png" group-title="付费高清",动漫秀场
-rtsp://115.233.41.137/PLTV/88888913/224/3221229236/72486907.smil
-#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://{{your_logo_address}}/Logo/游戏风云.png" group-title="付费高清",游戏风云
-rtsp://115.233.41.137/PLTV/88888913/224/3221229289/72488480.smil
-#EXTINF:-1 tvg-id="乐游" tvg-name="乐游" tvg-logo="https://{{your_logo_address}}/Logo/乐游.png" group-title="付费高清",乐游
-rtsp://115.233.41.137/PLTV/88888913/224/3221229285/72486834.smil
-#EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://{{your_logo_address}}/Logo/金色学堂.png" group-title="付费高清",金色学堂
-rtsp://115.233.41.137/PLTV/88888913/224/3221229315/72486946.smil
-#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://{{your_logo_address}}/Logo/生活时尚.png" group-title="付费高清",生活时尚
-rtsp://115.233.41.137/PLTV/88888913/224/3221229277/72486909.smil
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://{{your_logo_address}}/Logo/快乐垂钓.jpg" group-title="付费高清",快乐垂钓
+rtsp://115.233.41.137/PLTV/88888913/224/3221229491/148775761.smil
 #EXTINF:-1 tvg-id="浙江之声广播" tvg-name="浙江之声广播" tvg-logo="https://{{your_logo_address}}/Logo/浙江之声广播.png" group-title="广播",浙江之声广播
 rtsp://115.233.41.137/PLTV/88888913/224/3221228218/10000100000000060000000003102657_0.smil
 #EXTINF:-1 tvg-id="浙江新闻广播" tvg-name="浙江新闻广播" tvg-logo="https://{{your_logo_address}}/Logo/浙江新闻广播.png" group-title="广播",浙江新闻广播
@@ -307,12 +299,10 @@ rtsp://115.233.41.137/PLTV/88888913/224/3221228327/10000100000000060000000003102
 rtsp://115.233.41.137/PLTV/88888913/224/3221228291/10000100000000060000000003102680_0.smil
 #EXTINF:-1 tvg-id="浙江民生资讯广播" tvg-name="浙江民生资讯广播" tvg-logo="https://{{your_logo_address}}/Logo/浙江民生资讯广播.png" group-title="广播",浙江民生资讯广播
 rtsp://115.233.41.137/PLTV/88888913/224/3221228233/10000100000000060000000003102678_0.smil
-#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="" group-title="其他",东方财经
-rtsp://115.233.41.137/PLTV/88888913/224/3221229471/139134633.smil
-#EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="https://{{your_logo_address}}/Logo/环球旅游.png" group-title="其他",环球旅游
-rtsp://115.233.41.137/PLTV/88888913/224/3221229415/103499735.smil
-#EXTINF:-1 tvg-id="生态环境" tvg-name="生态环境" tvg-logo="https://{{your_logo_address}}/Logo/生态环境.png" group-title="其他",生态环境
-rtsp://115.233.41.137/PLTV/88888913/224/3221229458/133688507.smil
+#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://{{your_logo_address}}/Logo/江苏国际.png" group-title="其他",江苏国际
+rtsp://115.233.41.137/PLTV/88888913/224/3221229494/150343750.smil
+#EXTINF:-1 tvg-id="足球频道" tvg-name="足球频道" tvg-logo="https://{{your_logo_address}}/Logo/足球频道.png" group-title="其他",足球频道
+rtsp://115.233.41.137/PLTV/88888913/224/3221229500/152252632.smil
 #EXTINF:-1 tvg-id="高清导视" tvg-name="高清导视" tvg-logo="" group-title="其他",高清导视
 rtsp://115.233.41.137/PLTV/88888913/224/3221228038/10000100000000060000000001122729_0.smil
 #EXTINF:-1 tvg-id="导视频道" tvg-name="导视频道" tvg-logo="" group-title="其他",导视频道
@@ -349,7 +339,5 @@ rtsp://115.233.41.137/PLTV/88888913/224/3221229488/148085486.smil
 rtsp://115.233.41.137/PLTV/88888913/224/3221229472/148085491.smil
 #EXTINF:-1 tvg-id="直播室1" tvg-name="直播室1" tvg-logo="" group-title="其他",直播室1
 rtsp://115.233.41.137/PLTV/88888913/224/3221229466/148085530.smil
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="" group-title="其他",快乐垂钓
-rtsp://115.233.41.137/PLTV/88888913/224/3221229491/148775761.smil
 #EXTINF:-1 tvg-id="好享购" tvg-name="好享购" tvg-logo="" group-title="其他",好享购
 rtsp://115.233.41.137/PLTV/88888913/224/3221229475/148775850.smil
