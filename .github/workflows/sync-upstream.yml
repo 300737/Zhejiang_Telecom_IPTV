@@ -71,7 +71,7 @@ jobs:
             *)      OPTS="" ;;
           esac
 
-          if git merge $OPTS --no-edit "$BASE"; then
+          if git merge $OPTS --allow-unrelated-histories --no-edit "$BASE"; then
             echo "merged=true" >> "$GITHUB_OUTPUT"
             echo "已合并上游，模式=$MODE"
           else
