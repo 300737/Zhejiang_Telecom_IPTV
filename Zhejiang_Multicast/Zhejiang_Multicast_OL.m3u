@@ -59,6 +59,16 @@ http://{{your_udpxy_address}}/udp/233.50.202.107:5140
 http://{{your_udpxy_address}}/udp/233.50.202.109:5140
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://myepg.org/Logo/山东卫视.png" group-title="4K超高清",山东卫视4K
 http://{{your_udpxy_address}}/udp/233.50.202.108:5140
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://myepg.org/Logo/贵州卫视4K.png" group-title="4K超高清",贵州卫视4K
+http://{{your_udpxy_address}}/udp/233.50.202.120:5140
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://myepg.org/Logo/辽宁卫视4K.png" group-title="4K超高清",辽宁卫视4K
+http://{{your_udpxy_address}}/udp/233.50.202.121:5140
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://myepg.org/Logo/重庆卫视4K.png" group-title="4K超高清",重庆卫视4K
+http://{{your_udpxy_address}}/udp/233.50.202.122:5140
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://myepg.org/Logo/天津卫视4K.png" group-title="4K超高清",天津卫视4K
+http://{{your_udpxy_address}}/udp/233.50.202.124:5140
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://myepg.org/Logo/江西卫视4K.png" group-title="4K超高清",江西卫视4K
+http://{{your_udpxy_address}}/udp/233.50.202.123:5140
 #EXTINF:-1 tvg-id="多彩文体" tvg-name="多彩文体" tvg-logo="https://myepg.org/Logo/多彩文体.png" group-title="4K超高清",多彩文体4K
 http://{{your_udpxy_address}}/udp/233.50.200.52:5140
 #EXTINF:-1 tvg-id="BesTV-1" tvg-name="BesTV-1" tvg-logo="https://myepg.org/Logo/BesTV.png" group-title="4K超高清",BesTV-1
